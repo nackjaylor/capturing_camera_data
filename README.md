@@ -8,6 +8,7 @@ Everyone should have a process, but let's face it: they're rarely written down.
 2. Capture 50-100 frames to characterise the sensor fixed pattern noise.
 3. Average these frames (random noise proportional to 1/sqrt(num. frames)): what is left is the fixed pattern noise.
 4. Print out a calibration target, and measure it with a pair of calipers.
+5. Know the bit depth of your camera!
 
 ## Set the Camera
 1. Run a live feed from the camera.
